@@ -1,16 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/EI4bqZua)
-# Zadanie: Rejestr pracowników
-
-| Termin oddania | Punkty     |
-|----------------|:-----------|
-| 23.11.2024 23:00    |    10      |
-
---- 
-Przekroczenie terminu o **n** zajęć wiąże się z karą:
-- punkty uzyskania za realizację zadania są dzielone przez **2<sup>n</sup>**.
-
---- 
-
 Napisz program, który będzie implementacą rejestru pracowników w jednej ze światowych korporacji. 
 Jako wytyczną przyjmij fakt, iż korporacja charakteryzuje się 
 trzema podstawowymi typami zatrudnionych pracowników:
@@ -95,3 +82,5 @@ Projekt powinien również:
 - być zgodny z SOLID
 - realizować [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)
 - wykorzystywać koncepcję DTO oraz dziedziczenie i polimorfizm.
+
+## Zadanie zostało wykonane na potrzeby laboratoriów na Uniwersytecie Gdańskim
